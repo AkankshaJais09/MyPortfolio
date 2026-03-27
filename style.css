@@ -386,7 +386,7 @@ noscript {
     display: flex;
     list-style: none;
     justify-content: flex-end;
-    gap: 80px;
+    gap: 30px;
     color: var(--color-white)
 }
 
@@ -2010,10 +2010,69 @@ footer {
     }
 }
 
-
 @media only screen and (max-width: 1300px) and (max-height: 730px){
     .landing-page-container {
         height: fit-content;
         margin-top: 100px;  
     }
+}
+
+/* Education and Certifications Card Styling */
+.ed-cert-card {
+  background-image: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color));
+  border: 1px solid var(--color-navbarBorder-dark);
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--color-white);
+  box-shadow: 0 4px 15px var(--color-shadowDark);
+}
+
+.ed-cert-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-purple);
+  box-shadow: 0 8px 25px rgba(128, 0, 255, 0.2);
+}
+
+.ed-cert-card h3 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  color: var(--color-light-blue);
+  font-weight: 700;
+}
+
+.ed-cert-card p.ed-cert-subtitle {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--color-white);
+}
+
+.ed-cert-card p.ed-cert-info {
+  font-size: 1.6rem;
+  color: var(--color-gray);
+  margin-bottom: 20px;
+}
+
+.cert-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: bold;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.cert-btn:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
 }
